@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vật Tư Điện Nước Chính Hãng – Giá Sỉ Tại Kho | VMGS</title>
+<meta name="description" content="Chuyên cung cấp vật tư điện nước chính hãng, giá sỉ tại kho. Giao nhanh 2h. Hỗ trợ công trình, đại lý.">
+
+<link rel="canonical" href="https://YOUR_DOMAIN.com/">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Vật Tư Điện Nước Chính Hãng – Giá Sỉ Tại Kho">
+<meta property="og:description" content="Kho 3000+ sản phẩm điện nước. Giá sỉ minh bạch.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR_DOMAIN.com/">
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "name": "VMGS Điện Nước",
+ "url": "https://YOUR_DOMAIN.com",
+ "telephone": "0900000000",
+ "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "TP.HCM",
+   "addressCountry": "VN"
+ }
+}
+</script>
+
+<style>
+body{font-family:Arial, sans-serif;margin:0;color:#111}
+section{padding:60px 20px;max-width:1100px;margin:auto}
+h1,h2{margin-bottom:20px}
+.hero{background:#f5f7fa;text-align:center}
+.btn{background:#0066ff;color:#fff;padding:14px 28px;text-decoration:none;border-radius:6px}
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{padding:20px;border:1px solid #eee;border-radius:10px}
+form input, form textarea{width:100%;padding:12px;margin-bottom:10px}
+footer{background:#111;color:#fff;text-align:center;padding:30px}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>Vật Tư Điện Nước Chính Hãng – Giá Sỉ Tại Kho</h1>
+<p>Kho 3000+ sản phẩm – Giao nhanh 2h – Hỗ trợ công trình</p>
+<a href="#form" class="btn">Nhận Báo Giá Ngay</a>
+</section>
+
+<section>
+<h2>Sản Phẩm Chủ Lực</h2>
+<div class="grid grid-3">
+<div class="card"><h3>Ống PVC</h3><p>Đa dạng kích thước</p></div>
+<div class="card"><h3>Dây Điện</h3><p>Chính hãng – đủ chuẩn</p></div>
+<div class="card"><h3>Máy Bơm Nước</h3><p>Bảo hành chính hãng</p></div>
+</div>
+</section>
+
+<section>
+<h2>Lợi Thế Cạnh Tranh</h2>
+<ul>
+<li>Hàng chính hãng 100%</li>
+<li>Xuất VAT đầy đủ</li>
+<li>Chiết khấu đại lý cao</li>
+<li>Hỗ trợ kỹ thuật</li>
+</ul>
+</section>
+
+<section id="form">
+<h2>Đặt Hàng / Nhận Báo Giá</h2>
+<form id="orderForm">
+<input type="text" id="name" placeholder="Họ tên" required>
+<input type="tel" id="phone" placeholder="SĐT" required>
+<input type="text" id="address" placeholder="Địa chỉ">
+<textarea id="note" placeholder="Nhu cầu"></textarea>
+<button class="btn" type="submit">Gửi Thông Tin</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 VMGS Điện Nước | Hotline: 0900000000</p>
+</footer>
+
+<script>
+const scriptURL = 'YOUR_GOOGLE_SCRIPT_URL';
+
+document.getElementById('orderForm').addEventListener('submit', e => {
+e.preventDefault();
+fetch(scriptURL, {
+method: 'POST',
+body: JSON.stringify({
+name: name.value,
+phone: phone.value,
+address: address.value,
+note: note.value
+})
+})
+.then(res => {
+alert("Gửi thành công!");
+gtag('event','form_submit');
+})
+.catch(err => alert("Lỗi gửi form"));
+});
+</script>
+
+</body>
+</html>
